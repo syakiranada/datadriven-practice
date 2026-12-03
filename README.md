@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 |---|---|---|---|
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Medium | 2026-12-01 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Easy | 2026-12-01 |
-| [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-01 |
+| [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Medium | 2026-12-01 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-12-01 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Easy | 2026-12-01 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Easy | 2026-12-01 |

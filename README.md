@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Easy | 2026-12-01 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-12-01 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Easy | 2026-11-30 |
-| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-11-30 |
+| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-30 |
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-26 |
 | [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-11-25 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-11-25 |

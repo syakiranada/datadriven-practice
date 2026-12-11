@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-11 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-12-01 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-01 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-01 |

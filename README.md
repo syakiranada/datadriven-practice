@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-12-11 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-12-11 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-11 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-12-01 |

@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Green Light](./practice/sql/the-green-light) | SQL | Medium | 2026-12-11 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-12-11 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-12-11 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-12-11 |

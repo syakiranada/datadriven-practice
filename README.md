@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-12-21 |
-| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-12-21 |
+| [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-12-21 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-12-16 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-12-14 |
 | [Peak Retargeting Revenue Month](./practice/sql/peak-retargeting-revenue-month) | SQL | Hard | 2026-12-11 |

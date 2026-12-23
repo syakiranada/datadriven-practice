@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-12-11 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-12-11 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-11 |
-| [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-12-01 |
+| [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-12-01 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-01 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-01 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-12-01 |

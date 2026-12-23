@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-01 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-01 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-12-01 |
-| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-12-01 |
+| [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-12-01 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-01 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-12-01 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-11-30 |

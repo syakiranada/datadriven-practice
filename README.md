@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-12-01 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-12-01 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-01 |
-| [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-12-01 |
+| [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-12-01 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-11-30 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-30 |
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-26 |

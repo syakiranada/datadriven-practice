@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 |---|---|---|---|
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-12-21 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-12-21 |
-| [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-12-16 |
+| [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-12-16 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-12-14 |
 | [Followed Home](./practice/sql/followed-home) | SQL | Hard | 2026-12-11 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-11 |

@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-11-25 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-25 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-25 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-03 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-03 |
 
 <!-- datadriven:index:end -->
 

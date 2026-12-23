@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-12-11 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-12-11 |
 | [The Screens They Carry](./practice/sql/the-screens-they-carry) | SQL | Hard | 2026-12-11 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-11 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-12-11 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-12-01 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-01 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-01 |

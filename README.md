@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-30 |
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-26 |
 | [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-11-25 |
-| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-11-25 |
+| [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-25 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-25 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-03 |
 

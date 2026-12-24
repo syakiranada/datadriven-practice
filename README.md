@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/alpine_haven_5529), commit
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-11-30 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-30 |
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-26 |
-| [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-11-25 |
+| [Happy Enough](./practice/sql/happy-enough) | SQL | Easy | 2026-11-25 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-25 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-25 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-03 |
